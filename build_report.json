@@ -1,0 +1,1204 @@
+{
+  "generated_at": "2026-12-16T13:59:04+00:00",
+  "paths": {
+    "source": "/home/max/Coding/VPA/VGAP_Rlist",
+    "extracted": "/home/max/Coding/VPA/VGAP_Rlist_db/extracted",
+    "decoded": "/home/max/Coding/VPA/VGAP_Rlist_db/decoded",
+    "database": "/home/max/Coding/VPA/VGAP_Rlist_db/rlist.db"
+  },
+  "snapshots": 97,
+  "version_range": [
+    87,
+    257
+  ],
+  "date_range": {
+    "min": "1998-09-25",
+    "max": "2004-11-29",
+    "min_version": 87,
+    "max_version": 257
+  },
+  "totals": {
+    "snapshots": 97,
+    "persons": 883,
+    "rlist_entries": 29201,
+    "famehall_entries": 35737,
+    "nlist_entries": 821,
+    "history_games": 17634,
+    "history_entries": 174605,
+    "history_entries_with_person": 172693,
+    "history_entries_without_person": 1912,
+    "rlist_ctrl_rows": 1598,
+    "nlist_ctrl_rows": 6
+  },
+  "decoded": {
+    "path": "/home/max/Coding/VPA/VGAP_Rlist_db/decoded",
+    "files": 353,
+    "by_name": {
+      "R-LIST": 97,
+      "HISTORY": 97,
+      "N-LIST": 4,
+      "FAMEHALL": 93,
+      "R-POLICY.TXT": 62
+    },
+    "replacement_chars": 0,
+    "files_with_replacement": [],
+    "roundtrip_failed": [],
+    "checks": {
+      "files": 353,
+      "invalid_utf8": [],
+      "cyrillic_name_found": true,
+      "history_header_found": true,
+      "box_drawing_found": true
+    }
+  },
+  "encoding_checks": {
+    "db_cyrillic_sample": {
+      "value": "Сергей Орловский",
+      "hits": {
+        "rlist_entries.name": 0,
+        "nlist_entries.name": 4,
+        "famehall_entries.name": 93,
+        "history_entries.player_name": 97,
+        "persons.display_name": 1
+      },
+      "total": 195
+    },
+    "db_replacement_char_rows": {
+      "rlist_entries.name": 0,
+      "nlist_entries.name": 0,
+      "famehall_entries.name": 0,
+      "history_entries.player_name": 0,
+      "persons.display_name": 0
+    },
+    "db_game_masters_with_cyrillic": []
+  },
+  "checks": {
+    "sqlite_integrity_check": "ok",
+    "foreign_key_check_empty": true,
+    "foreign_key_check_rows": [],
+    "snapshot_dates_monotonic": true,
+    "unique_snapshots": true,
+    "decoded_files_match": true,
+    "decoded_utf8_valid": true,
+    "rlist_ranks_checked": true,
+    "famehall_ranks_checked": true,
+    "nlist_ranks_checked": true,
+    "history_games_checked": true
+  },
+  "excluded_duplicates": [
+    {
+      "archive": "rlist.rar",
+      "sha256": "4d782e570ecd96d8b5ee0b18dc0fed8b18604308d83cf3ef46238541ce184b89",
+      "reason": "дубликат среза (побайтово совпадает с rlist257)",
+      "compared_with": "rlist257.rar",
+      "compared_sha256": "4d782e570ecd96d8b5ee0b18dc0fed8b18604308d83cf3ef46238541ce184b89",
+      "identical": true
+    }
+  ],
+  "conflicts": {
+    "alexey ivanov": {
+      "addresses": [
+        "2:5022/19.19",
+        "2:5030/340"
+      ],
+      "all_addresses": [
+        "2:5022/19.19",
+        "2:5030/340"
+      ],
+      "persons": [
+        {
+          "person_id": 115,
+          "person_key": "alexey ivanov|2:5022/19.19",
+          "display_name": "Alexey Ivanov",
+          "distinguisher": "2:5022/19.19"
+        },
+        {
+          "person_id": 116,
+          "person_key": "alexey ivanov|2:5030/340",
+          "display_name": "Alexey Ivanov",
+          "distinguisher": "2:5030/340"
+        }
+      ],
+      "occurrences": [
+        "rlist87/rlist: 2:5022/19.19, 2:5030/340",
+        "rlist97/rlist: 2:5022/19.19, 2:5030/340",
+        "rlist98/rlist: 2:5022/19.19, 2:5030/340",
+        "rlist221/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist222/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist223/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist224/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist225/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist226/famehall: 2:5022/19.19, 2:5030/340",
+        "rlist227/famehall: 2:5022/19.19, 2:5030/340"
+      ]
+    },
+    "andrew marchenko": {
+      "addresses": [
+        "2:4641/13.104",
+        "2:468/94"
+      ],
+      "all_addresses": [
+        "2:4641/13.104",
+        "2:468/94"
+      ],
+      "persons": [
+        {
+          "person_id": 177,
+          "person_key": "andrew marchenko|2:4641/13.104",
+          "display_name": "Andrew Marchenko",
+          "distinguisher": "2:4641/13.104"
+        },
+        {
+          "person_id": 178,
+          "person_key": "andrew marchenko|2:468/94",
+          "display_name": "Andrew Marchenko",
+          "distinguisher": "2:468/94"
+        }
+      ],
+      "occurrences": [
+        "rlist158/famehall: 2:4641/13.104, 2:468/94",
+        "rlist159/famehall: 2:4641/13.104, 2:468/94",
+        "rlist178/famehall: 2:4641/13.104, 2:468/94",
+        "rlist179/famehall: 2:4641/13.104, 2:468/94",
+        "rlist180/famehall: 2:4641/13.104, 2:468/94",
+        "rlist181/famehall: 2:4641/13.104, 2:468/94",
+        "rlist188/famehall: 2:4641/13.104, 2:468/94",
+        "rlist190/famehall: 2:4641/13.104, 2:468/94",
+        "rlist191/famehall: 2:4641/13.104, 2:468/94",
+        "rlist192/famehall: 2:4641/13.104, 2:468/94"
+      ]
+    },
+    "maxim ivanov": {
+      "addresses": [
+        "942:95/1.4",
+        "paul_muaddib@mail.ru"
+      ],
+      "all_addresses": [
+        "2:5030/753.35",
+        "942:95/1.4",
+        "paul_muaddib@mail.ru"
+      ],
+      "persons": [
+        {
+          "person_id": 508,
+          "person_key": "maxim ivanov|2:5030/753.35",
+          "display_name": "Maxim Ivanov",
+          "distinguisher": "2:5030/753.35"
+        },
+        {
+          "person_id": 509,
+          "person_key": "maxim ivanov|942:95/1.4",
+          "display_name": "Maxim Ivanov",
+          "distinguisher": "942:95/1.4"
+        },
+        {
+          "person_id": 510,
+          "person_key": "maxim ivanov|paul_muaddib@mail.ru",
+          "display_name": "Maxim Ivanov",
+          "distinguisher": "paul_muaddib@mail.ru"
+        }
+      ],
+      "occurrences": [
+        "rlist236/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist237/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist238/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist239/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist240/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist241/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist242/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist243/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist244/famehall: 942:95/1.4, paul_muaddib@mail.ru",
+        "rlist245/famehall: 942:95/1.4, paul_muaddib@mail.ru"
+      ]
+    }
+  },
+  "per_snapshot": [
+    {
+      "version": 87,
+      "snapshot_date": "1998-09-25",
+      "source_archive": "rlist87.arj",
+      "rlist": 188,
+      "famehall": 0,
+      "nlist": 218,
+      "history_games": 87
+    },
+    {
+      "version": 97,
+      "snapshot_date": "1998-12-29",
+      "source_archive": "RLIST97.ARJ",
+      "rlist": 206,
+      "famehall": 0,
+      "nlist": 210,
+      "history_games": 97
+    },
+    {
+      "version": 98,
+      "snapshot_date": "1999-01-24",
+      "source_archive": "RLIST98.ARJ",
+      "rlist": 206,
+      "famehall": 0,
+      "nlist": 217,
+      "history_games": 98
+    },
+    {
+      "version": 99,
+      "snapshot_date": "1999-01-29",
+      "source_archive": "RLIST99.ARJ",
+      "rlist": 188,
+      "famehall": 0,
+      "nlist": 176,
+      "history_games": 99
+    },
+    {
+      "version": 102,
+      "snapshot_date": "1999-03-27",
+      "source_archive": "RLIST102.ARJ",
+      "rlist": 281,
+      "famehall": 156,
+      "nlist": 0,
+      "history_games": 102
+    },
+    {
+      "version": 103,
+      "snapshot_date": "1999-03-31",
+      "source_archive": "RLIST103.ARJ",
+      "rlist": 284,
+      "famehall": 159,
+      "nlist": 0,
+      "history_games": 103
+    },
+    {
+      "version": 104,
+      "snapshot_date": "1999-04-01",
+      "source_archive": "RLIST104.ARJ",
+      "rlist": 289,
+      "famehall": 158,
+      "nlist": 0,
+      "history_games": 104
+    },
+    {
+      "version": 105,
+      "snapshot_date": "1999-04-09",
+      "source_archive": "RLIST105.ARJ",
+      "rlist": 294,
+      "famehall": 159,
+      "nlist": 0,
+      "history_games": 105
+    },
+    {
+      "version": 106,
+      "snapshot_date": "1999-04-16",
+      "source_archive": "RLIST106.ARJ",
+      "rlist": 291,
+      "famehall": 162,
+      "nlist": 0,
+      "history_games": 106
+    },
+    {
+      "version": 107,
+      "snapshot_date": "1999-06-26",
+      "source_archive": "rlist107.arj",
+      "rlist": 281,
+      "famehall": 176,
+      "nlist": 0,
+      "history_games": 107
+    },
+    {
+      "version": 111,
+      "snapshot_date": "1999-09-21",
+      "source_archive": "rlist111.arj",
+      "rlist": 268,
+      "famehall": 198,
+      "nlist": 0,
+      "history_games": 111
+    },
+    {
+      "version": 112,
+      "snapshot_date": "1999-10-11",
+      "source_archive": "rlist112.arj",
+      "rlist": 266,
+      "famehall": 201,
+      "nlist": 0,
+      "history_games": 112
+    },
+    {
+      "version": 115,
+      "snapshot_date": "1999-10-21",
+      "source_archive": "rlist115.arj",
+      "rlist": 265,
+      "famehall": 211,
+      "nlist": 0,
+      "history_games": 115
+    },
+    {
+      "version": 117,
+      "snapshot_date": "1999-11-08",
+      "source_archive": "rlist117.rar",
+      "rlist": 268,
+      "famehall": 218,
+      "nlist": 0,
+      "history_games": 117
+    },
+    {
+      "version": 119,
+      "snapshot_date": "1999-11-15",
+      "source_archive": "rlist119.rar",
+      "rlist": 269,
+      "famehall": 221,
+      "nlist": 0,
+      "history_games": 119
+    },
+    {
+      "version": 120,
+      "snapshot_date": "1999-11-16",
+      "source_archive": "rlist120.rar",
+      "rlist": 271,
+      "famehall": 221,
+      "nlist": 0,
+      "history_games": 120
+    },
+    {
+      "version": 121,
+      "snapshot_date": "1999-11-30",
+      "source_archive": "rlist121.rar",
+      "rlist": 259,
+      "famehall": 233,
+      "nlist": 0,
+      "history_games": 121
+    },
+    {
+      "version": 122,
+      "snapshot_date": "1999-12-20",
+      "source_archive": "rlist122.rar",
+      "rlist": 257,
+      "famehall": 238,
+      "nlist": 0,
+      "history_games": 122
+    },
+    {
+      "version": 123,
+      "snapshot_date": "2000-01-06",
+      "source_archive": "rlist123.rar",
+      "rlist": 254,
+      "famehall": 241,
+      "nlist": 0,
+      "history_games": 123
+    },
+    {
+      "version": 124,
+      "snapshot_date": "2000-01-09",
+      "source_archive": "rlist124.rar",
+      "rlist": 250,
+      "famehall": 245,
+      "nlist": 0,
+      "history_games": 124
+    },
+    {
+      "version": 125,
+      "snapshot_date": "2000-01-17",
+      "source_archive": "rlist125.rar",
+      "rlist": 247,
+      "famehall": 249,
+      "nlist": 0,
+      "history_games": 125
+    },
+    {
+      "version": 126,
+      "snapshot_date": "2000-03-19",
+      "source_archive": "rlist126.rar",
+      "rlist": 217,
+      "famehall": 284,
+      "nlist": 0,
+      "history_games": 126
+    },
+    {
+      "version": 127,
+      "snapshot_date": "2000-03-24",
+      "source_archive": "rlist127.rar",
+      "rlist": 220,
+      "famehall": 283,
+      "nlist": 0,
+      "history_games": 127
+    },
+    {
+      "version": 129,
+      "snapshot_date": "2000-04-25",
+      "source_archive": "rlist129.rar",
+      "rlist": 219,
+      "famehall": 288,
+      "nlist": 0,
+      "history_games": 129
+    },
+    {
+      "version": 130,
+      "snapshot_date": "2000-05-26",
+      "source_archive": "rlist130.rar",
+      "rlist": 347,
+      "famehall": 168,
+      "nlist": 0,
+      "history_games": 130
+    },
+    {
+      "version": 133,
+      "snapshot_date": "2000-07-31",
+      "source_archive": "rlist133.rar",
+      "rlist": 206,
+      "famehall": 320,
+      "nlist": 0,
+      "history_games": 133
+    },
+    {
+      "version": 138,
+      "snapshot_date": "2000-11-22",
+      "source_archive": "rlist138.rar",
+      "rlist": 183,
+      "famehall": 363,
+      "nlist": 0,
+      "history_games": 138
+    },
+    {
+      "version": 142,
+      "snapshot_date": "2001-02-12",
+      "source_archive": "rlist142.rar",
+      "rlist": 230,
+      "famehall": 322,
+      "nlist": 0,
+      "history_games": 142
+    },
+    {
+      "version": 143,
+      "snapshot_date": "2001-03-24",
+      "source_archive": "rlist143.rar",
+      "rlist": 213,
+      "famehall": 339,
+      "nlist": 0,
+      "history_games": 143
+    },
+    {
+      "version": 144,
+      "snapshot_date": "2001-03-24",
+      "source_archive": "rlist144.rar",
+      "rlist": 220,
+      "famehall": 338,
+      "nlist": 0,
+      "history_games": 144
+    },
+    {
+      "version": 145,
+      "snapshot_date": "2001-03-29",
+      "source_archive": "rlist145.rar",
+      "rlist": 213,
+      "famehall": 354,
+      "nlist": 0,
+      "history_games": 145
+    },
+    {
+      "version": 146,
+      "snapshot_date": "2001-04-06",
+      "source_archive": "rlist146.rar",
+      "rlist": 219,
+      "famehall": 352,
+      "nlist": 0,
+      "history_games": 146
+    },
+    {
+      "version": 147,
+      "snapshot_date": "2001-05-29",
+      "source_archive": "rlist147.rar",
+      "rlist": 218,
+      "famehall": 355,
+      "nlist": 0,
+      "history_games": 147
+    },
+    {
+      "version": 150,
+      "snapshot_date": "2001-08-04",
+      "source_archive": "rlist150.rar",
+      "rlist": 231,
+      "famehall": 357,
+      "nlist": 0,
+      "history_games": 151
+    },
+    {
+      "version": 152,
+      "snapshot_date": "2001-10-11",
+      "source_archive": "rlist152.rar",
+      "rlist": 216,
+      "famehall": 372,
+      "nlist": 0,
+      "history_games": 152
+    },
+    {
+      "version": 153,
+      "snapshot_date": "2001-10-28",
+      "source_archive": "rlist153.rar",
+      "rlist": 207,
+      "famehall": 383,
+      "nlist": 0,
+      "history_games": 153
+    },
+    {
+      "version": 154,
+      "snapshot_date": "2001-10-29",
+      "source_archive": "rlist154.rar",
+      "rlist": 210,
+      "famehall": 380,
+      "nlist": 0,
+      "history_games": 154
+    },
+    {
+      "version": 155,
+      "snapshot_date": "2001-11-02",
+      "source_archive": "rlist155.rar",
+      "rlist": 208,
+      "famehall": 382,
+      "nlist": 0,
+      "history_games": 155
+    },
+    {
+      "version": 156,
+      "snapshot_date": "2001-11-29",
+      "source_archive": "rlist156.rar",
+      "rlist": 204,
+      "famehall": 392,
+      "nlist": 0,
+      "history_games": 156
+    },
+    {
+      "version": 157,
+      "snapshot_date": "2001-12-18",
+      "source_archive": "rlist157.rar",
+      "rlist": 199,
+      "famehall": 402,
+      "nlist": 0,
+      "history_games": 157
+    },
+    {
+      "version": 158,
+      "snapshot_date": "2002-02-14",
+      "source_archive": "rlist158.rar",
+      "rlist": 192,
+      "famehall": 414,
+      "nlist": 0,
+      "history_games": 158
+    },
+    {
+      "version": 159,
+      "snapshot_date": "2002-03-10",
+      "source_archive": "rlist159.rar",
+      "rlist": 197,
+      "famehall": 413,
+      "nlist": 0,
+      "history_games": 159
+    },
+    {
+      "version": 178,
+      "snapshot_date": "2002-03-21",
+      "source_archive": "rlist178.rar",
+      "rlist": 285,
+      "famehall": 408,
+      "nlist": 0,
+      "history_games": 178
+    },
+    {
+      "version": 179,
+      "snapshot_date": "2002-03-26",
+      "source_archive": "rlist179.rar",
+      "rlist": 285,
+      "famehall": 414,
+      "nlist": 0,
+      "history_games": 179
+    },
+    {
+      "version": 180,
+      "snapshot_date": "2002-04-23",
+      "source_archive": "rlist180.rar",
+      "rlist": 277,
+      "famehall": 424,
+      "nlist": 0,
+      "history_games": 180
+    },
+    {
+      "version": 181,
+      "snapshot_date": "2002-04-27",
+      "source_archive": "rlist181.rar",
+      "rlist": 282,
+      "famehall": 424,
+      "nlist": 0,
+      "history_games": 181
+    },
+    {
+      "version": 188,
+      "snapshot_date": "2002-06-07",
+      "source_archive": "rlist188.rar",
+      "rlist": 294,
+      "famehall": 425,
+      "nlist": 0,
+      "history_games": 188
+    },
+    {
+      "version": 190,
+      "snapshot_date": "2002-06-08",
+      "source_archive": "rlist190.rar",
+      "rlist": 303,
+      "famehall": 423,
+      "nlist": 0,
+      "history_games": 190
+    },
+    {
+      "version": 191,
+      "snapshot_date": "2002-06-11",
+      "source_archive": "rlist191.rar",
+      "rlist": 305,
+      "famehall": 422,
+      "nlist": 0,
+      "history_games": 191
+    },
+    {
+      "version": 192,
+      "snapshot_date": "2002-06-12",
+      "source_archive": "rlist192.rar",
+      "rlist": 308,
+      "famehall": 422,
+      "nlist": 0,
+      "history_games": 192
+    },
+    {
+      "version": 193,
+      "snapshot_date": "2002-06-13",
+      "source_archive": "rlist193.rar",
+      "rlist": 314,
+      "famehall": 422,
+      "nlist": 0,
+      "history_games": 193
+    },
+    {
+      "version": 200,
+      "snapshot_date": "2002-07-20",
+      "source_archive": "rlist200.rar",
+      "rlist": 334,
+      "famehall": 427,
+      "nlist": 0,
+      "history_games": 200
+    },
+    {
+      "version": 201,
+      "snapshot_date": "2002-09-29",
+      "source_archive": "rlist201.rar",
+      "rlist": 327,
+      "famehall": 436,
+      "nlist": 0,
+      "history_games": 201
+    },
+    {
+      "version": 202,
+      "snapshot_date": "2002-09-29",
+      "source_archive": "rlist202.rar",
+      "rlist": 330,
+      "famehall": 436,
+      "nlist": 0,
+      "history_games": 202
+    },
+    {
+      "version": 203,
+      "snapshot_date": "2002-09-29",
+      "source_archive": "rlist203.rar",
+      "rlist": 334,
+      "famehall": 435,
+      "nlist": 0,
+      "history_games": 203
+    },
+    {
+      "version": 204,
+      "snapshot_date": "2002-09-29",
+      "source_archive": "rlist204.rar",
+      "rlist": 335,
+      "famehall": 435,
+      "nlist": 0,
+      "history_games": 204
+    },
+    {
+      "version": 205,
+      "snapshot_date": "2002-09-29",
+      "source_archive": "rlist205.rar",
+      "rlist": 339,
+      "famehall": 435,
+      "nlist": 0,
+      "history_games": 205
+    },
+    {
+      "version": 206,
+      "snapshot_date": "2002-10-04",
+      "source_archive": "rlist206.rar",
+      "rlist": 341,
+      "famehall": 435,
+      "nlist": 0,
+      "history_games": 206
+    },
+    {
+      "version": 207,
+      "snapshot_date": "2002-10-04",
+      "source_archive": "rlist207.rar",
+      "rlist": 345,
+      "famehall": 434,
+      "nlist": 0,
+      "history_games": 207
+    },
+    {
+      "version": 208,
+      "snapshot_date": "2002-10-04",
+      "source_archive": "rlist208.rar",
+      "rlist": 347,
+      "famehall": 434,
+      "nlist": 0,
+      "history_games": 208
+    },
+    {
+      "version": 215,
+      "snapshot_date": "2002-10-05",
+      "source_archive": "rlist215.rar",
+      "rlist": 363,
+      "famehall": 434,
+      "nlist": 0,
+      "history_games": 215
+    },
+    {
+      "version": 218,
+      "snapshot_date": "2002-10-09",
+      "source_archive": "rlist218.rar",
+      "rlist": 365,
+      "famehall": 438,
+      "nlist": 0,
+      "history_games": 218
+    },
+    {
+      "version": 220,
+      "snapshot_date": "2002-11-07",
+      "source_archive": "rlist220.rar",
+      "rlist": 370,
+      "famehall": 439,
+      "nlist": 0,
+      "history_games": 220
+    },
+    {
+      "version": 221,
+      "snapshot_date": "2002-11-16",
+      "source_archive": "rlist221.rar",
+      "rlist": 359,
+      "famehall": 454,
+      "nlist": 0,
+      "history_games": 221
+    },
+    {
+      "version": 222,
+      "snapshot_date": "2002-11-16",
+      "source_archive": "rlist222.rar",
+      "rlist": 359,
+      "famehall": 454,
+      "nlist": 0,
+      "history_games": 222
+    },
+    {
+      "version": 223,
+      "snapshot_date": "2002-11-26",
+      "source_archive": "rlist223.rar",
+      "rlist": 360,
+      "famehall": 453,
+      "nlist": 0,
+      "history_games": 223
+    },
+    {
+      "version": 224,
+      "snapshot_date": "2003-01-06",
+      "source_archive": "rlist224.rar",
+      "rlist": 357,
+      "famehall": 457,
+      "nlist": 0,
+      "history_games": 224
+    },
+    {
+      "version": 225,
+      "snapshot_date": "2003-01-25",
+      "source_archive": "rlist225.rar",
+      "rlist": 363,
+      "famehall": 456,
+      "nlist": 0,
+      "history_games": 225
+    },
+    {
+      "version": 226,
+      "snapshot_date": "2003-01-25",
+      "source_archive": "rlist226.rar",
+      "rlist": 367,
+      "famehall": 456,
+      "nlist": 0,
+      "history_games": 226
+    },
+    {
+      "version": 227,
+      "snapshot_date": "2003-01-29",
+      "source_archive": "rlist227.rar",
+      "rlist": 370,
+      "famehall": 455,
+      "nlist": 0,
+      "history_games": 227
+    },
+    {
+      "version": 228,
+      "snapshot_date": "2003-02-02",
+      "source_archive": "rlist228.rar",
+      "rlist": 371,
+      "famehall": 454,
+      "nlist": 0,
+      "history_games": 228
+    },
+    {
+      "version": 229,
+      "snapshot_date": "2003-02-17",
+      "source_archive": "rlist229.rar",
+      "rlist": 374,
+      "famehall": 454,
+      "nlist": 0,
+      "history_games": 229
+    },
+    {
+      "version": 230,
+      "snapshot_date": "2003-03-13",
+      "source_archive": "rlist230.rar",
+      "rlist": 361,
+      "famehall": 468,
+      "nlist": 0,
+      "history_games": 230
+    },
+    {
+      "version": 231,
+      "snapshot_date": "2003-05-19",
+      "source_archive": "rlist231.rar",
+      "rlist": 355,
+      "famehall": 474,
+      "nlist": 0,
+      "history_games": 231
+    },
+    {
+      "version": 233,
+      "snapshot_date": "2003-05-19",
+      "source_archive": "rlist233.rar",
+      "rlist": 356,
+      "famehall": 474,
+      "nlist": 0,
+      "history_games": 233
+    },
+    {
+      "version": 234,
+      "snapshot_date": "2003-06-03",
+      "source_archive": "rlist234.rar",
+      "rlist": 358,
+      "famehall": 473,
+      "nlist": 0,
+      "history_games": 234
+    },
+    {
+      "version": 235,
+      "snapshot_date": "2003-06-06",
+      "source_archive": "rlist235.rar",
+      "rlist": 359,
+      "famehall": 473,
+      "nlist": 0,
+      "history_games": 235
+    },
+    {
+      "version": 236,
+      "snapshot_date": "2003-07-18",
+      "source_archive": "rlist236.rar",
+      "rlist": 344,
+      "famehall": 489,
+      "nlist": 0,
+      "history_games": 236
+    },
+    {
+      "version": 237,
+      "snapshot_date": "2003-07-18",
+      "source_archive": "rlist237.rar",
+      "rlist": 346,
+      "famehall": 489,
+      "nlist": 0,
+      "history_games": 237
+    },
+    {
+      "version": 238,
+      "snapshot_date": "2003-07-18",
+      "source_archive": "rlist238.rar",
+      "rlist": 346,
+      "famehall": 489,
+      "nlist": 0,
+      "history_games": 238
+    },
+    {
+      "version": 239,
+      "snapshot_date": "2003-07-18",
+      "source_archive": "rlist239.rar",
+      "rlist": 349,
+      "famehall": 489,
+      "nlist": 0,
+      "history_games": 239
+    },
+    {
+      "version": 240,
+      "snapshot_date": "2003-07-21",
+      "source_archive": "rlist240.rar",
+      "rlist": 343,
+      "famehall": 495,
+      "nlist": 0,
+      "history_games": 240
+    },
+    {
+      "version": 241,
+      "snapshot_date": "2003-08-20",
+      "source_archive": "rlist241.rar",
+      "rlist": 344,
+      "famehall": 495,
+      "nlist": 0,
+      "history_games": 241
+    },
+    {
+      "version": 242,
+      "snapshot_date": "2003-08-20",
+      "source_archive": "rlist242.rar",
+      "rlist": 348,
+      "famehall": 495,
+      "nlist": 0,
+      "history_games": 242
+    },
+    {
+      "version": 243,
+      "snapshot_date": "2003-08-20",
+      "source_archive": "rlist243.rar",
+      "rlist": 351,
+      "famehall": 495,
+      "nlist": 0,
+      "history_games": 243
+    },
+    {
+      "version": 244,
+      "snapshot_date": "2003-08-20",
+      "source_archive": "rlist244.rar",
+      "rlist": 352,
+      "famehall": 495,
+      "nlist": 0,
+      "history_games": 244
+    },
+    {
+      "version": 245,
+      "snapshot_date": "2003-10-14",
+      "source_archive": "rlist245.rar",
+      "rlist": 350,
+      "famehall": 497,
+      "nlist": 0,
+      "history_games": 245
+    },
+    {
+      "version": 246,
+      "snapshot_date": "2003-10-28",
+      "source_archive": "rlist246.rar",
+      "rlist": 342,
+      "famehall": 510,
+      "nlist": 0,
+      "history_games": 246
+    },
+    {
+      "version": 248,
+      "snapshot_date": "2003-10-29",
+      "source_archive": "rlist248.rar",
+      "rlist": 345,
+      "famehall": 508,
+      "nlist": 0,
+      "history_games": 248
+    },
+    {
+      "version": 249,
+      "snapshot_date": "2003-11-03",
+      "source_archive": "RLIST249.RAR",
+      "rlist": 428,
+      "famehall": 426,
+      "nlist": 0,
+      "history_games": 249
+    },
+    {
+      "version": 250,
+      "snapshot_date": "2003-11-07",
+      "source_archive": "rlist250.rar",
+      "rlist": 431,
+      "famehall": 426,
+      "nlist": 0,
+      "history_games": 250
+    },
+    {
+      "version": 251,
+      "snapshot_date": "2003-11-28",
+      "source_archive": "rlist251.rar",
+      "rlist": 413,
+      "famehall": 444,
+      "nlist": 0,
+      "history_games": 251
+    },
+    {
+      "version": 252,
+      "snapshot_date": "2003-12-17",
+      "source_archive": "rlist252.rar",
+      "rlist": 415,
+      "famehall": 444,
+      "nlist": 0,
+      "history_games": 252
+    },
+    {
+      "version": 254,
+      "snapshot_date": "2003-12-31",
+      "source_archive": "rlist254.rar",
+      "rlist": 413,
+      "famehall": 446,
+      "nlist": 0,
+      "history_games": 254
+    },
+    {
+      "version": 255,
+      "snapshot_date": "2004-01-14",
+      "source_archive": "rlist255.rar",
+      "rlist": 413,
+      "famehall": 446,
+      "nlist": 0,
+      "history_games": 255
+    },
+    {
+      "version": 256,
+      "snapshot_date": "2004-11-12",
+      "source_archive": "rlist256.rar",
+      "rlist": 363,
+      "famehall": 497,
+      "nlist": 0,
+      "history_games": 256
+    },
+    {
+      "version": 257,
+      "snapshot_date": "2004-11-29",
+      "source_archive": "rlist257.rar",
+      "rlist": 362,
+      "famehall": 498,
+      "nlist": 0,
+      "history_games": 257
+    }
+  ],
+  "anomalies": [
+    "Исключён дубликат rlist.rar (sha256 4d782e570ecd...), совпадает с rlist257.rar",
+    "Версия 130: дата среза исправлена с 1999-05-26 04:09:36 на 2000-05-26T04:09:36 (опечатка года в архиве)",
+    "rlist150/HISTORY: максимальная партия 151 не совпадает с версией среза 150",
+    "Конфликтное имя 'alexey ivanov': 2 персоны по адресам ['2:5022/19.19', '2:5030/340']",
+    "Конфликтное имя 'andrew marchenko': 2 персоны по адресам ['2:4641/13.104', '2:468/94']",
+    "Конфликтное имя 'maxim ivanov': 3 персоны по адресам ['2:5030/753.35', '942:95/1.4', 'paul_muaddib@mail.ru']",
+    "Повреждённая строка (управляющие символы): rlist246/FAMEHALL: строка 564: хвост после рейтинга 'c' проигнорирован (строка '║ 510 ║ David MA\\x0cVano         │                             │   0 ║      0c ║')"
+  ],
+  "warnings": [
+    "Распаковка rlist87.arj в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist87",
+    "Распаковка RLIST97.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist97",
+    "Распаковка RLIST98.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist98",
+    "Распаковка RLIST99.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist99",
+    "Распаковка RLIST102.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist102",
+    "Распаковка RLIST103.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist103",
+    "Распаковка RLIST104.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist104",
+    "Распаковка RLIST105.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist105",
+    "Распаковка RLIST106.ARJ в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist106",
+    "Распаковка rlist107.arj в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist107",
+    "Распаковка rlist111.arj в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist111",
+    "Распаковка rlist112.arj в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist112",
+    "Распаковка rlist115.arj в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist115",
+    "Распаковка rlist117.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist117",
+    "Распаковка rlist119.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist119",
+    "Распаковка rlist120.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist120",
+    "Распаковка rlist121.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist121",
+    "Распаковка rlist122.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist122",
+    "Распаковка rlist123.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist123",
+    "Распаковка rlist124.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist124",
+    "Распаковка rlist125.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist125",
+    "Распаковка rlist126.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist126",
+    "Распаковка rlist127.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist127",
+    "Распаковка rlist129.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist129",
+    "Распаковка rlist130.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist130",
+    "Распаковка rlist133.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist133",
+    "Распаковка rlist138.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist138",
+    "Распаковка rlist142.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist142",
+    "Распаковка rlist143.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist143",
+    "Распаковка rlist144.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist144",
+    "Распаковка rlist145.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist145",
+    "Распаковка rlist146.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist146",
+    "Распаковка rlist147.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist147",
+    "Распаковка rlist150.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist150",
+    "Распаковка rlist152.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist152",
+    "Распаковка rlist153.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist153",
+    "Распаковка rlist154.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist154",
+    "Распаковка rlist155.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist155",
+    "Распаковка rlist156.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist156",
+    "Распаковка rlist157.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist157",
+    "Распаковка rlist158.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist158",
+    "Распаковка rlist159.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist159",
+    "Распаковка rlist178.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist178",
+    "Распаковка rlist179.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist179",
+    "Распаковка rlist180.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist180",
+    "Распаковка rlist181.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist181",
+    "Распаковка rlist188.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist188",
+    "Распаковка rlist190.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist190",
+    "Распаковка rlist191.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist191",
+    "Распаковка rlist192.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist192",
+    "Распаковка rlist193.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist193",
+    "Распаковка rlist200.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist200",
+    "Распаковка rlist201.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist201",
+    "Распаковка rlist202.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist202",
+    "Распаковка rlist203.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist203",
+    "Распаковка rlist204.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist204",
+    "Распаковка rlist205.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist205",
+    "Распаковка rlist206.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist206",
+    "Распаковка rlist207.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist207",
+    "Распаковка rlist208.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist208",
+    "Распаковка rlist215.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist215",
+    "Распаковка rlist218.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist218",
+    "Распаковка rlist220.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist220",
+    "Распаковка rlist221.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist221",
+    "Распаковка rlist222.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist222",
+    "Распаковка rlist223.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist223",
+    "Распаковка rlist224.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist224",
+    "Распаковка rlist225.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist225",
+    "Распаковка rlist226.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist226",
+    "Распаковка rlist227.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist227",
+    "Распаковка rlist228.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist228",
+    "Распаковка rlist229.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist229",
+    "Распаковка rlist230.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist230",
+    "Распаковка rlist231.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist231",
+    "Распаковка rlist233.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist233",
+    "Распаковка rlist234.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist234",
+    "Распаковка rlist235.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist235",
+    "Распаковка rlist236.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist236",
+    "Распаковка rlist237.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist237",
+    "Распаковка rlist238.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist238",
+    "Распаковка rlist239.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist239",
+    "Распаковка rlist240.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist240",
+    "Распаковка rlist241.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist241",
+    "Распаковка rlist242.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist242",
+    "Распаковка rlist243.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist243",
+    "Распаковка rlist244.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist244",
+    "Распаковка rlist245.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist245",
+    "Распаковка rlist246.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist246",
+    "rlist246/FAMEHALL: строка 564: хвост после рейтинга 'c' проигнорирован (строка '║ 510 ║ David MA\\x0cVano         │                             │   0 ║      0c ║')",
+    "rlist246/HISTORY: строка 10: управляющие символы заменены пробелами",
+    "rlist246/HISTORY: строка 94: управляющие символы заменены пробелами",
+    "rlist246/HISTORY: строка 440: управляющие символы заменены пробелами",
+    "rlist246/HISTORY: строка 479: управляющие символы заменены пробелами",
+    "rlist246/HISTORY: строка 1382: управляющие символы заменены пробелами",
+    "Распаковка rlist248.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist248",
+    "Распаковка RLIST249.RAR в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist249",
+    "Распаковка rlist250.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist250",
+    "Распаковка rlist251.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist251",
+    "Распаковка rlist252.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist252",
+    "Распаковка rlist254.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist254",
+    "Распаковка rlist255.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist255",
+    "Распаковка rlist256.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist256",
+    "Распаковка rlist257.rar в /home/max/Coding/VPA/VGAP_Rlist_db/extracted/rlist257"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-16T13:59:10+00:00",
+  "paths": {
+    "extracted": "/home/max/Coding/VPA/VGAP_Rlist_db/extracted",
+    "utf8": "/home/max/Coding/VPA/VGAP_Rlist_db/utf8",
+    "archive": "/home/max/Coding/VPA/VGAP_Rlist_db/vgap_rlist_utf8.tar.gz"
+  },
+  "source_files": 363,
+  "utf8_files": 363,
+  "archive_members": 363,
+  "counts_match": true,
+  "by_name": {
+    "FAMEHALL": 93,
+    "FILE_ID.DIZ": 10,
+    "HISTORY": 97,
+    "N-LIST": 4,
+    "R-LIST": 97,
+    "R-POLICY.TXT": 62
+  },
+  "replacement_chars": 0,
+  "files_with_replacement": [],
+  "roundtrip_failed": [],
+  "utf8_strict_ok": true,
+  "utf8_bad": [],
+  "archive_utf8_strict_ok": true,
+  "archive_bad_utf8": [],
+  "archive": {
+    "path": "/home/max/Coding/VPA/VGAP_Rlist_db/vgap_rlist_utf8.tar.gz",
+    "size_bytes": 4576691,
+    "sha256": "e757462df56c29b9ac33ca462867c98cdec370ec78249660d79d1b13e37619c3"
+  },
+  "samples": {
+    "cyrillic_name": {
+      "needle": "Сергей Орловский",
+      "file": "rlist102/FAMEHALL"
+    },
+    "history_header": {
+      "needle": "Партия номер",
+      "file": "rlist102/HISTORY"
+    },
+    "box_drawing": {
+      "needle": "║",
+      "file": "rlist102/FAMEHALL"
+    },
+    "famehall_header": {
+      "needle": "Игрок",
+      "file": "rlist102/FAMEHALL"
+    }
+  }
+}

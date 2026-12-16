@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e1318">
+  <title>VGA Planets — Рейтинг-листы (1998–2004)</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <h1>VGA Planets <span class="brand-dash">—</span> Рейтинг-листы</h1>
+        <p class="brand-years">1998–2004 · R-LIST, FameHall, HISTORY</p>
+      </div>
+      <div id="stats" class="stats" aria-live="polite">
+        <span class="stats-loading">Загрузка статистики…</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs wrap" aria-label="Разделы">
+    <div class="tabs-inner" role="tablist">
+      <a href="#search" class="tab active" data-tab="search" role="tab" aria-selected="true">Исторический срез</a>
+      <a href="#best" class="tab" data-tab="best" role="tab" aria-selected="false">Лучшее место</a>
+      <a href="#timeline" class="tab" data-tab="timeline" role="tab" aria-selected="false">График рейтинга</a>
+      <a href="#famehall" class="tab" data-tab="famehall" role="tab" aria-selected="false">FameHall</a>
+      <a href="#history" class="tab" data-tab="history" role="tab" aria-selected="false">История партий</a>
+      <a href="#about" class="tab" data-tab="about" role="tab" aria-selected="false">О данных</a>
+    </div>
+  </nav>
+
+  <main id="main" class="wrap">
+
+    <!-- 1. Исторический срез -->
+    <section class="tab-panel" data-panel="search" id="panel-search" role="tabpanel" aria-label="Исторический срез">
+      <div class="panel-intro">
+        <h2>Исторический срез</h2>
+        <p>Поиск по имени или части имени. Показывает найденных персон и все их вхождения в R-LIST и FameHall по срезам.</p>
+      </div>
+      <form class="search-form" id="search-form" autocomplete="off">
+        <label class="field grow">
+          <span class="sr-only">Имя игрока</span>
+          <input id="search-q" name="q" type="search" placeholder="Имя или часть имени, например Vano" required>
+        </label>
+        <button class="btn primary" type="submit">Найти</button>
+      </form>
+      <div id="search-results" class="results" aria-live="polite">
+        <div class="state idle">Введите имя игрока, чтобы увидеть его историю по срезам.</div>
+      </div>
+    </section>
+
+    <!-- 2. Лучшее место -->
+    <section class="tab-panel" data-panel="best" id="panel-best" role="tabpanel" aria-label="Лучшее место" hidden>
+      <div class="panel-intro">
+        <h2>Лучшее место</h2>
+        <p>Минимальное место за всю историю R-LIST для каждого найденного человека. При равенстве места выше тот, у кого больше рейтинг, затем более ранний срез.</p>
+      </div>
+      <form class="search-form" id="best-form" autocomplete="off">
+        <label class="field grow">
+          <span class="sr-only">Имя игрока</span>
+          <input id="best-q" type="search" placeholder="Имя или часть имени" required>
+        </label>
+        <button class="btn primary" type="submit">Найти лучшее место</button>
+      </form>
+      <div id="best-results" class="results" aria-live="polite">
+        <div class="state idle">Введите имя игрока, чтобы увидеть его лучшие места.</div>
+      </div>
+    </section>
+
+    <!-- 3. График рейтинга -->
+    <section class="tab-panel" data-panel="timeline" id="panel-timeline" role="tabpanel" aria-label="График рейтинга" hidden>
+      <div class="panel-intro">
+        <h2>График рейтинга</h2>
+        <p>Найдите игрока и выберите персону. На графике — рейтинг выбранного игрока по срезам и линии трёх лидеров последнего R-LIST.</p>
+      </div>
+      <form class="search-form" id="timeline-form" autocomplete="off">
+        <label class="field grow">
+          <span class="sr-only">Имя игрока</span>
+          <input id="timeline-q" type="search" placeholder="Имя или часть имени" required>
+        </label>
+        <button class="btn primary" type="submit">Найти игрока</button>
+      </form>
+      <div id="timeline-persons" class="person-picks" aria-live="polite"></div>
+      <div id="timeline-output" class="results"></div>
+    </section>
+
+    <!-- 4. FameHall -->
+    <section class="tab-panel" data-panel="famehall" id="panel-famehall" role="tabpanel" aria-label="FameHall" hidden>
+      <div class="panel-intro">
+        <h2>FameHall</h2>
+        <p>«Зал славы»: архив выбывших из активного R-LIST игроков с замороженным последним рейтингом, числом партий и адресом. Если игрок возвращается в R-LIST, он исчезает из FameHall. Выберите срез и при необходимости отфильтруйте записи по имени.</p>
+      </div>
+      <form class="toolbar" id="famehall-form" autocomplete="off">
+        <label class="field">
+          <span>Срез</span>
+          <select id="famehall-version"></select>
+        </label>
+        <label class="field grow">
+          <span>Фильтр по имени</span>
+          <input id="famehall-q" type="search" placeholder="Часть имени">
+        </label>
+        <button class="btn primary" type="submit">Показать</button>
+      </form>
+      <div id="famehall-output" class="results" aria-live="polite">
+        <div class="state idle">Выберите срез, чтобы увидеть FameHall.</div>
+      </div>
+    </section>
+
+    <!-- 5. История партий -->
+    <section class="tab-panel" data-panel="history" id="panel-history" role="tabpanel" aria-label="История партий" hidden>
+      <div class="panel-intro">
+        <h2>История партий (HISTORY)</h2>
+        <p>Накопительный журнал завершённых партий на дату среза: гейм-мастер, ID, дата окончания, средний рейтинг и игроки с изменением рейтинга. Выберите срез, затем партию в списке.</p>
+      </div>
+      <form class="toolbar" id="history-form" autocomplete="off">
+        <label class="field">
+          <span>Срез</span>
+          <select id="history-version"></select>
+        </label>
+        <button class="btn primary" type="submit">Показать</button>
+      </form>
+      <div class="history-layout">
+        <div id="history-list" class="history-list" aria-live="polite">
+          <div class="state idle">Выберите срез, чтобы увидеть список партий.</div>
+        </div>
+        <div id="history-detail" class="history-detail" aria-live="polite">
+          <div class="state idle">Выберите партию в списке.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. О данных -->
+    <section class="tab-panel" data-panel="about" id="panel-about" role="tabpanel" aria-label="О данных" hidden>
+      <div class="panel-intro">
+        <h2>О данных</h2>
+        <p>Локальный просмотрщик архива рейтинг-листов VGA Planets 1998–2004. Ниже — что лежит в базе и как читать разделы.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Состав архива</h3>
+          <ul>
+            <li>97 уникальных срезов R-LIST / HISTORY / FAMEHALL: с 1998-09-25 по 2004-11-29, версии 87…257.</li>
+            <li>Дубликат <code>rlist.rar</code> совпадал с <code>rlist257</code> и исключён из базы.</li>
+            <li>Все файлы были в кодировке CP866 и сконвертированы в UTF-8.</li>
+            <li>Даты срезов взяты из внутренних дат архивов.</li>
+            <li>У среза 130 внутренняя дата содержала опечатку года (1999); исправлено на 2000-05-26 по соседним срезам и HISTORY. Пояснение сохранено в базе.</li>
+            <li>N-LIST (новички с одной партией) встречается в четырёх ранних срезах 87/97/98/99 и тоже сохранён в базе.</li>
+            <li>В HISTORY среза 150 записана 151 игра (включая игру 151) — особенность исходного файла.</li>
+          </ul>
+        </article>
+
+        <article class="about-card">
+          <h3>R-LIST</h3>
+          <p>Активный рейтинг-лист игроков на дату среза: место, имя, FIDO/e-mail, число партий и рейтинг.</p>
+        </article>
+
+        <article class="about-card">
+          <h3>FAMEHALL</h3>
+          <p>«Зал славы» — архив выбывших из активного R-LIST игроков. Для каждого выбывшего хранится замороженный последний рейтинг, число партий, адрес и место в FameHall по рейтингу. Если игрок возвращается в активный R-LIST, он исчезает из FameHall.</p>
+          <p>Примеры: Victor Moshnik был в FameHall в срезах 102–181, затем вернулся в R-LIST. В rlist249 82 игрока вернулись из FameHall в R-LIST, а в rlist256 52 игрока перешли из R-LIST в FameHall из-за давности.</p>
+          <p>Первый FAMEHALL появился в rlist102; в срезах 87/97/98/99 его ещё нет. Начиная с версии 249 (2003-11-03) добавлена колонка «Последняя партия» (год.месяц последней сыгранной партии).</p>
+          <p>Аномалия: в rlist130 FameHall содержит только 168 записей и является усечённым подмножеством rlist129 (288 записей) — вероятно, ошибка сборки архива. В базе сохранено как в исходнике.</p>
+        </article>
+
+        <article class="about-card">
+          <h3>HISTORY</h3>
+          <p>Накопительный журнал завершённых партий на дату среза: номер партии, гейм-мастер, ID, дата окончания, средний рейтинг партии и таблица игроков со старым рейтингом, игровым рейтингом и новым рейтингом. В последнем срезе архива записано 257 партий; в каждом срезе хранится своя версия HISTORY, привязанная к дате среза.</p>
+        </article>
+
+        <article class="about-card">
+          <h3>Персоны и однофамильцы</h3>
+          <p>В R-LIST есть однофамильцы-одноимённики (например, два Alexey Ivanov с разными адресами). В базе они разделены на отдельные персоны; у таких персон рядом с именем показывается distinguisher — адрес, по которому их можно различить.</p>
+        </article>
+
+        <article class="about-card">
+          <h3>Как читать разделы</h3>
+          <ul>
+            <li><strong>Исторический срез</strong> — все вхождения найденных персон в R-LIST и FameHall по датам срезов.</li>
+            <li><strong>Лучшее место</strong> — минимальное место за всю историю R-LIST; при равенстве места выше тот, у кого больше рейтинг, затем более ранний срез.</li>
+            <li><strong>График рейтинга</strong> — динамика рейтинга выбранного игрока и трёх лидеров последнего R-LIST; пропуски в серии разрывают линию.</li>
+            <li><strong>FameHall</strong> и <strong>История партий</strong> — просмотр одного среза за раз.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Данные: архив рейтинг-листов VGA Planets, 1998–2004. Локальный просмотрщик, только чтение.</p>
+  </footer>
+
+  <noscript>
+    <div class="wrap"><div class="state error">Для работы интерфейса нужен включённый JavaScript.</div></div>
+  </noscript>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
